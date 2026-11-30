@@ -80,13 +80,12 @@
   .spot iframe{display:block;border:0;border-radius:16px}
 
   /* live */
-  .videos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:760px}
   figure{background:var(--bg2);border:1px solid var(--line);border-radius:18px;overflow:hidden}
   figure video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#000}
   figcaption{padding:14px 16px;font-size:14px;color:var(--mute)}
   figcaption b{color:var(--ink);font-weight:600;display:block;font-size:15px}
-  @media (max-width:860px){.videos{grid-template-columns:1fr 1fr}.videos figure:last-child{display:none}}
-  @media (max-width:520px){.videos{grid-template-columns:1fr}.videos figure:last-child{display:block}}
+  @media (max-width:520px){.videos{grid-template-columns:1fr}}
 
   /* about */
   .about{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
@@ -108,9 +107,9 @@
   @media (max-width:600px){.show{grid-template-columns:1fr;gap:6px}}
 
   /* photos */
-  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-  .grid img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;object-position:50% 25%}
-  @media (max-width:640px){.grid{grid-template-columns:1fr 1fr}}
+  .grid{columns:3;column-gap:14px}
+  .grid img{width:100%;height:auto;border-radius:14px;margin-bottom:14px;break-inside:avoid}
+  @media (max-width:640px){.grid{columns:2;column-gap:10px}.grid img{margin-bottom:10px}}
 
   /* contact */
   .contact{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:end}
@@ -210,16 +209,12 @@
       </div>
       <div class="videos">
         <figure class="reveal">
-          <video src="video/ask-dedigin.mp4" poster="img/poster-ask-dedigin.jpg" controls playsinline preload="none"></video>
+          <video src="video/ask-dedigin.mp4" poster="img/poster-ask-dedigin-v2.jpg" controls playsinline preload="none"></video>
           <figcaption><b>Aşk Dediğin</b>Canlı · IF Performance Hall</figcaption>
         </figure>
         <figure class="reveal">
-          <video src="video/koca-bir-yalan.mp4" poster="img/poster-koca-bir-yalan.jpg" controls playsinline preload="none"></video>
+          <video src="video/koca-bir-yalan.mp4" poster="img/poster-koca-bir-yalan-v2.jpg" controls playsinline preload="none"></video>
           <figcaption><b>Koca Bir Yalan</b>Canlı · IF Performance Hall</figcaption>
-        </figure>
-        <figure class="reveal">
-          <video src="video/yigidim-aslanim.mp4" poster="img/poster-yigidim-aslanim.jpg" controls playsinline preload="none"></video>
-          <figcaption><b>Yiğidim Aslanım</b>Seyirciyle birlikte</figcaption>
         </figure>
       </div>
     </div>
@@ -264,15 +259,17 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <h2>Fotoğraflar</h2>
-        <p><a class="btn" href="ali-aydogdu-basin-fotograflari.zip" download>↓ Basın fotoğraflarını indir</a></p>
+        <p>10 Kasım 2026 · IF Performance Hall, Ankara</p>
       </div>
       <div class="grid">
-        <img class="reveal" src="img/foto1.jpg" alt="Ali Aydoğdu sahnede" loading="lazy">
-        <img class="reveal" src="img/foto2.jpg" alt="Ali Aydoğdu sahnede" loading="lazy">
-        <img class="reveal" src="img/foto3.jpg" alt="Ali Aydoğdu sahnede" loading="lazy">
-        <img class="reveal" src="img/foto4.jpg" alt="Ali Aydoğdu sahnede" loading="lazy">
-        <img class="reveal" src="img/foto5.jpg" alt="Ali Aydoğdu sahnede" loading="lazy">
-        <img class="reveal" src="img/foto6.jpg" alt="Ali Aydoğdu sahnede" loading="lazy">
+        <img class="reveal" src="img/canli-1.jpg" alt="Ali Aydoğdu sahnede, IF Performance Hall" loading="lazy">
+        <img class="reveal" src="img/canli-2.jpg" alt="Ali Aydoğdu sahnede, IF Performance Hall" loading="lazy">
+        <img class="reveal" src="img/canli-3.jpg" alt="Ali Aydoğdu sahnede, IF Performance Hall" loading="lazy">
+        <img class="reveal" src="img/canli-4.jpg" alt="Ali Aydoğdu sahnede, IF Performance Hall" loading="lazy">
+        <img class="reveal" src="img/canli-5.jpg" alt="Ali Aydoğdu sahnede, IF Performance Hall" loading="lazy">
+        <img class="reveal" src="img/canli-6.jpg" alt="Ali Aydoğdu sahnede, IF Performance Hall" loading="lazy">
+        <img class="reveal" src="img/canli-7.jpg" alt="Ali Aydoğdu sahnede, IF Performance Hall" loading="lazy">
+        <img class="reveal" src="img/canli-8.jpg" alt="Ali Aydoğdu sahnede, IF Performance Hall" loading="lazy">
       </div>
     </div>
   </section>

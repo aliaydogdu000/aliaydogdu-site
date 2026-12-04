@@ -66,6 +66,7 @@
   /* music */
   .releases{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
   .rel{background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:30px;display:flex;flex-direction:column;gap:18px;position:relative;overflow:hidden}
+  .rel img.art{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;padding:0;display:block}
   .rel .art{aspect-ratio:1;border-radius:14px;display:grid;place-items:center;text-align:center;padding:20px;font-family:var(--serif);font-weight:800;line-height:.95;font-size:clamp(34px,4.4vw,52px)}
   .rel.kby .art{background:radial-gradient(120% 90% at 30% 20%,#5a2a16 0%,#2a140c 55%,#140b07 100%);color:var(--acc2)}
   .rel.ad .art{background:radial-gradient(120% 90% at 70% 20%,#7a3b1d 0%,#3b1d10 55%,#160c08 100%);color:#f6d8b8}
@@ -174,10 +175,10 @@
       <div class="releases">
         <article class="rel kby reveal">
           <span class="badge" id="kby-badge">4 Aralık</span>
-          <div class="art">Koca<br>Bir<br>Yalan</div>
+          <img class="art" src="img/kby-kapak.jpg" alt="Koca Bir Yalan kapak" loading="lazy">
           <div>
             <h3>Koca Bir Yalan</h3>
-            <div class="meta">Single · 2026</div>
+            <div class="meta">Single · 4 Aralık 2026</div>
           </div>
           <div class="links">
             <a class="btn" href="https://open.spotify.com/artist/6AL2qXegsl43hMYdFCdOrT" target="_blank" rel="noopener">Spotify</a>
